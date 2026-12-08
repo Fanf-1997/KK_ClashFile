@@ -11,6 +11,11 @@ DOMAIN-SUFFIX,gov.hk
 #AEROSOFT ONE
 DOMAIN,d3qjdw4mzt57az.cloudfront.net
 
+# 工作
+DOMAIN-KEYWORD,cathaypacific
+DOMAIN-KEYWORD,airbus
+DOMAIN-KEYWORD,boeing
+
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
 DOMAIN-KEYWORD,gov
